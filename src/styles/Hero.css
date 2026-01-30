@@ -1,0 +1,53 @@
+.hero {
+  width: 100%;
+  height: 520px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-slide {
+  width: 100%;
+  height: 100%;
+  background-image: url("https://kemetconstructing.com/img/navimages/nav2.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  padding: 0 16px;
+}
+
+.hero-icon {
+  font-size: 46px;
+  margin-bottom: 12px;
+}
+
+.hero-content h1 {
+  font-size: clamp(26px, 3.5vw, 44px);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #1ea7e1;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+}
